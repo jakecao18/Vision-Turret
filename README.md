@@ -25,14 +25,16 @@ The system will use a camera to detect objects, calculate their positions within
 -  Manual control
 -  Live web dashboard
 
-| # | Component | URL | Quantity | Purpose |
-|---|---|---|---:|---|---|
-| 1 | ESP32 | ESP32 DevKit | 1 | Main microcontroller |
-| 2 | Stepper Motor | NEMA 17 | 3 | Pan, tilt and additional axis |
-| 3 | Stepper Driver | TMC2209 / A4988 | 3 | Stepper motor control |
-| 4 | Rotary Encoder | Incremental encoder | 3 | Position feedback |
-| 5 | Servo Motor | High-torque servo | 2 | Auxiliary mechanisms |
-| 6 | DC Motor | TBD | 2 | Auxiliary movement 
-| 7 | Camera | USB Webcam | 1 | Object detection and tracking |
-| 8 | Power Supply | 12V DC | 1 | System power |
-| 9 | PCB | Custom-designed | 1 | Hardware integration |
+## Bill of Materials (BOM)
+
+| # | Component | Specification | URL | Quantity | Purpose |
+|---|---|---|---|---:|---|
+| 1 | ESP32 | DevKit V1 | [Link](#) | 1 | Main microcontroller |
+| 2 | Stepper Motor | NEMA 17 | [Link](#) | 3 | Pan, tilt and additional axis |
+| 3 | Stepper Driver | TMC2209 / A4988 | [Link](#) | 3 | Stepper motor control |
+| 4 | Rotary Encoder | Incremental encoder | [Link](#) | 3 | Position feedback |
+| 5 | Servo Motor | High-torque servo | [Link](#) | 2 | Auxiliary mechanisms |
+| 6 | DC Motor | TBD | [Link](#) | 2 | Auxiliary movement |
+| 7 | Camera | USB Webcam | [Link](#) | 1 | Object detection and tracking |
+| 8 | Power Supply | 12V DC | [Link](#) | 1 | System power |
+| 9 | PCB | Custom-designed | N/A | 1 | Hardware integration |
