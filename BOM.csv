@@ -1,0 +1,26 @@
+Item name,Quantity,Total price (USD),Link,Description
+"Elegoo ESP32 30-pin dev board, 3-pack (J1)",1,15.99,https://www.amazon.ca/ELEGOO-ESP-WROOM-32-Development-Bluetooth-Microcontroller/dp/B0D8SXGL9C,Main controller for everything on the board
+BTT TMC2209 V1.2 stepper driver module (J2 J3 J4),3,15.93,https://www.aliexpress.com/item/33029587820.html,One quiet stepper driver per NEMA17
+"DRV8874 DC motor driver carrier, Pololu-style 14-pin (J17 J18)",2,40.92,https://de.aliexpress.com/w/wholesale-drv8874.html,One H-bridge driver per RK-370 motor
+"MP1584EN buck converter, 2-pack (J10 J11)",2,7.99,https://www.amazon.ca/DZS-Elec-Converter-Adjustable-Regulator/dp/B07JWGN1F6,Steps 12 V down to 7.5 V (motors) and 5 V (logic)
+PCA9685 16-channel PWM servo driver (J12),1,7.32,https://www.amazon.ca/Aolidsive-Adjustable-Frequency-Robotics-Projects/dp/B0GWRH3984,Drives the two servos over I2C
+"NEMA17 stepper 17HS4401S, 40 mm, 1.5 A",2,24.00,https://www.aliexpress.com/item/1005006099292828.html,Two stepper axes (pan and tilt)
+"NEMA17 stepper 17HS08-1004S, 20 mm, 1.0 A",1,8.82,https://www.aliexpress.com/item/1005002085817269.html,Lightweight lead-screw stepper
+"RK-370PH-5030/47 DC motor, 3-7.4 V",2,10.00,https://www.aliexpress.com/item/1005009205428038.html,Two DC motor axes
+"MG90S metal-gear micro servo, 4-pack (use 2)",2,11.99,https://www.amazon.ca/Miuzei-Geared-Helicopter-Arduino-Project/dp/B0CP98TZJ2,Two small servo axes
+AS5047P magnetic encoder board with magnet,5,50.00,https://www.amazon.com/AS5047P-Magnetic-Position-Breakout-Compatible/dp/B0DLJ6XDNM,Measures shaft angle on the 3 steppers and 2 DC motors
+12 V 10 A 120 W power supply (J8),1,18.99,https://www.amazon.ca/Universal-Regulated-Switching-Industrial-Transformer/dp/B0CCL86TGY,Main power input for the whole board
+"IRF4905 P-channel MOSFET, 10-pack (Q1)",1,12.49,https://www.amazon.ca/SING-LTD-Transistor-P-Channel-Rectifier/dp/B0B73XR9LR,Reverse-polarity protection on the 12 V input
+"1N4742A 12 V zener diode, 100-pack (D1)",1,9.99,https://www.amazon.com/100-Pieces-Chanzon-1N4742A-DO-204AL/dp/B079KJKNSN,Protects the MOSFET gate
+"P6KE15CA TVS diode, 50-pack (D2)",1,6.61,https://www.amazon.ca/50-Pieces-P6KE15CA-DO-204AC-Bidirectional/dp/B079KKG4PC,Clamps voltage spikes on 12 V
+"SS34 Schottky diode SMA, 100-pack (D3)",1,6.99,https://www.amazon.ca/100-Pieces-SS34-Schottky-Rectifier/dp/B079KHVRKD,Stops USB and 5 V back-feeding each other
+"5x20 mm PCB fuse holder BLX-A, 10-pack (F1)",1,1.09,https://www.aliexpress.com/item/32664571048.html,Holds the main fuse; check 22.6 mm pitch
+5x20 mm glass fuse assortment (F1),1,9.99,https://www.amazon.ca/WMYCONGCONG-5x20mm-Holder-Inline-Assortment/dp/B098JVN9V1,Opens on a short circuit; 5 A to start
+"Electrolytic capacitor assortment, 16-50 V (C1 C4 C7 C10 C11 C12)",6,14.99,https://www.amazon.ca/Capacitors-Electrolytic-Assortment-1uF-2200uF-Electronic/dp/B0CGRHZR7P,"Bulk capacitors for the 12 V, 7.5 V and 5 V rails"
+100 nF ceramic capacitor kit (C2 C3 C5 C6 C8 C9 C13 C14),8,12.99,https://www.amazon.ca/Tnisesm-Assortment-0-1uF-100nF-Monolithic-Multilayer/dp/B08DNF191P,Noise filtering at driver supply pins and motor terminals
+0805 SMD resistor kit (R1-R6),6,2.09,https://www.aliexpress.com/w/wholesale-resistor-smd-10k-0805.html,Pull-ups and pull-downs; needs 10 k and 1 k values
+"10 k 1/4 W axial resistor, 100-pack (R7-R10)",4,5.99,https://www.amazon.com/Resistor-Tolerance-Resistors-Limiting-Certificated/dp/B08QRJZ82J,Pull-ups on the DC encoder inputs
+JST XH 2.5 mm connector kit (J5 J6 J7),1,11.99,https://amazon.ca/Connector-Double-Sided-Manufacturers-Electronic-Enthusiasts/dp/B0731NHS9R,Plugs for the three stepper motor cables
+"5.08 mm 2-position screw terminal, 20-pack (J8 J14 J15 J16)",4,8.99,https://www.amazon.ca/20pcs-Terminal-Block-Screw-Connector/dp/B0CP48D44S,"Power in, servo power and DC motor outputs"
+2.54 mm male and female header assortment (J12 J13 J19-J23),1,19.85,https://www.amazon.ca/Connector-Assortment-Stackable-Breakaway-Prototype/dp/B09BDX69VX,Pin headers and sockets for modules and encoders
+TOTAL,,336.00,,Excludes shipping and tax
